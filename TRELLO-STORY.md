@@ -1,4 +1,3 @@
-Pivotal Tracker Story
 
 ## Feature
 
